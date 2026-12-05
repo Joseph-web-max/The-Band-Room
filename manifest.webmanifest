@@ -1,0 +1,9 @@
+{
+  "name": "Seben Groove Studio",
+  "short_name": "Seben Studio",
+  "description": "Offline-first seben practice mixer and audio loop tool",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0b13",
+  "theme_color": "#100d19"
+}
